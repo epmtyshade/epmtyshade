@@ -1,12 +1,11 @@
-```console
-kirill@github:~$ cat about.txt
-```
+```c
+#include <life.h>
 
-```text
-Не гонюсь за количеством библиотек.
-Пишу так, чтобы через полгода сам разобрался за минуту.
-```
-
-```console
-kirill@github:~$ _
+// Алгоритм успеха
+while (noSuccess) {
+    tryAgain();
+    if (Success)
+        break;
+    improve();
+}
 ```
