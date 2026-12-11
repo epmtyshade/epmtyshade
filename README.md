@@ -1,30 +1,66 @@
-### Кирилл Смирнов
+<div align="center">
 
-Пишу на Java, Dart, SQL и встроенном языке 1С.
-Учебные и курсовые проекты — от игр и CLI до баз данных и учётных систем.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=190&section=header&text=Kirill%20Smirnov&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Java%20%C2%B7%20Dart%20%C2%B7%20SQL%20%C2%B7%201C&descSize=16&descAlignY=58" width="100%"/>
 
----
+</div>
 
-**Проекты**
+<br/>
 
-| Проект | Что это | Стек |
-|---|---|---|
-| [sudoku](https://github.com/epmtyshade/sudoku) | Игра «Судоку» с генератором головоломок, решателем и статистикой | Java, Swing |
-| [mobile-dev](https://github.com/epmtyshade/mobile-dev) | Консольный клиент Wikipedia: разбор аргументов, HTTP, тесты | Dart |
-| [cinema-db](https://github.com/epmtyshade/cinema-db) | База данных продажи билетов кинотеатра | Oracle, SQL |
-| [practicum-1c](https://github.com/epmtyshade/practicum-1c) | Учёт спортивного инвентаря на платформе 1С | 1С:Предприятие |
+<table align="center">
+<tr>
+<td width="50%" valign="top">
 
----
+**Десктоп**
 
-**Стек**
+Приложения на Java и Swing. Генерация данных,
+алгоритмы поиска с возвратом, событийная модель,
+сериализация состояния.
 
-| Язык | Где применяю |
-|---|---|
-| Java | десктопные приложения на Swing |
-| Dart | консольные инструменты, работа с HTTP API |
-| SQL | проектирование схем, запросы, триггеры в Oracle |
-| 1С | учётные системы, регистры, документы |
+</td>
+<td width="50%" valign="top">
 
----
+**CLI**
 
-![Статистика](https://github-readme-stats.vercel.app/api?username=epmtyshade&show_icons=true&hide_title=true&hide_border=true&include_all_commits=true&count_private=true&theme=github_dark)
+Инструменты на Dart. Свой парсер аргументов,
+работа с HTTP API, асинхронность, файловое
+логирование, тесты на реальных данных.
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+**Данные**
+
+Схемы баз данных. Нормализация, суррогатные
+ключи, связи и ограничения, запросы и триггеры
+для Oracle.
+
+</td>
+<td valign="top">
+
+**Учёт**
+
+Конфигурации 1С. Регистры накопления и сведений,
+проведение документов, контроль остатков,
+отчётность.
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=epmtyshade&theme=github-dark-blue&hide_border=true&background=00000000&date_format=j%20M%5B%20Y%5D&locale=ru" height="160"/>
+
+</div>
+
+<br/>
+
+<div align="center">
+<sub><i>Код — это форма мышления, а не набор символов.</i></sub>
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=110&section=footer" width="100%"/>
