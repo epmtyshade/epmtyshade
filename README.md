@@ -1,11 +1,5 @@
-```c
-#include <life.h>
+<div align="center">
 
-// Алгоритм успеха
-while (noSuccess) {
-    tryAgain();
-    if (Success)
-        break;
-    improve();
-}
-```
+<img src="profile.png" width="620"/>
+
+</div>
