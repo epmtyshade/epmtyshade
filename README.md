@@ -1,25 +1,11 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=200&section=header&animation=fadeIn" width="100%"/>
+<img src="https://streak-stats.demolab.com?user=epmtyshade&theme=transparent&hide_border=true&background=00000000&date_format=j%20M%5B%20Y%5D&locale=ru&card_width=420" width="420"/>
 
 </div>
 
-<br/><br/>
+<br/>
 
 <div align="center">
-
-<img src="https://streak-stats.demolab.com?user=epmtyshade&theme=github-dark-blue&hide_border=true&background=00000000&date_format=j%20M%5B%20Y%5D&locale=ru&card_width=500" width="500"/>
-
+<sub><i>Простота — предпосылка надёжности.</i></sub>
 </div>
-
-<br/><br/>
-
-<div align="center">
-
-> *Простота — предпосылка надёжности.*
-
-</div>
-
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=140&section=footer" width="100%"/>
