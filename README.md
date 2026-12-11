@@ -1,5 +1,10 @@
-<div align="center">
+```c
+#include <life.h>
 
-<img src="profile.png" width="620"/>
-
-</div>
+while (noSuccess) {
+    tryAgain();
+    if (Success)
+        break;
+    improve();
+}
+```
