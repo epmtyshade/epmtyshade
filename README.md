@@ -1,3 +1,5 @@
+<img src="dots.png" width="240" height="40" alt=""/>
+
 ```c
 #include <life.h>
 
