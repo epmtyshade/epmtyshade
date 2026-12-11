@@ -1,11 +1,12 @@
-<div align="center">
+```console
+kirill@github:~$ cat about.txt
+```
 
-<img src="https://streak-stats.demolab.com?user=epmtyshade&theme=transparent&hide_border=true&background=00000000&date_format=j%20M%5B%20Y%5D&locale=ru&card_width=420" width="420"/>
+```text
+Не гонюсь за количеством библиотек.
+Пишу так, чтобы через полгода сам разобрался за минуту.
+```
 
-</div>
-
-<br/>
-
-<div align="center">
-<sub><i>Простота — предпосылка надёжности.</i></sub>
-</div>
+```console
+kirill@github:~$ _
+```
